@@ -1,0 +1,642 @@
+{
+  "CCOi2501": {
+    "codigo": "CCOi2501",
+    "codigo_oficial": "CCOi2501",
+    "nome": "Introdução à Ciência da Computação",
+    "periodo": 1,
+    "ordem": 1,
+    "carga_horaria": 32,
+    "categoria": "profissionalizante",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "CCOi2502": {
+    "codigo": "CCOi2502",
+    "codigo_oficial": "CCOi2502",
+    "nome": "Matemática Discreta",
+    "periodo": 1,
+    "ordem": 2,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2202": {
+    "codigo": "ECOi2202",
+    "codigo_oficial": "ECOi2202",
+    "nome": "Lógica de Programação",
+    "periodo": 1,
+    "ordem": 3,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "HUMi2203": {
+    "codigo": "HUMi2203",
+    "codigo_oficial": "HUMi2203",
+    "nome": "Língua Inglesa",
+    "periodo": 1,
+    "ordem": 4,
+    "carga_horaria": 32,
+    "categoria": "humanas",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "MATi2302": {
+    "codigo": "MATi2302",
+    "codigo_oficial": "MATi2302",
+    "nome": "Geometria Analítica e Álgebra Linear",
+    "periodo": 1,
+    "ordem": 5,
+    "carga_horaria": 64,
+    "categoria": "matematica",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "BIAi2502": {
+    "codigo": "BIAi2502",
+    "codigo_oficial": "BIAi2502",
+    "nome": "Seminários de Inteligência Artificial",
+    "periodo": 1,
+    "ordem": 6,
+    "carga_horaria": 32,
+    "categoria": "profissionalizante",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "EAMi30": {
+    "codigo": "EAMi30",
+    "codigo_oficial": "EAMi30",
+    "nome": "Ciências do Ambiente",
+    "periodo": 1,
+    "ordem": 7,
+    "carga_horaria": 32,
+    "categoria": "profissionalizante",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2204": {
+    "codigo": "ECOi2204",
+    "codigo_oficial": "ECOi2204",
+    "nome": "Algoritmos e Estruturas de Dados I",
+    "periodo": 2,
+    "ordem": 1,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2202"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "BIAi2518": {
+    "codigo": "BIAi2518",
+    "codigo_oficial": "BIAi2518",
+    "nome": "Fundamentos de IA",
+    "periodo": 2,
+    "ordem": 2,
+    "carga_horaria": 64,
+    "categoria": "profissionalizante",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "BIAi2504": {
+    "codigo": "BIAi2504",
+    "codigo_oficial": "BIAi2504",
+    "nome": "Introdução à Ciência de Dados",
+    "periodo": 2,
+    "ordem": 3,
+    "carga_horaria": 64,
+    "categoria": "profissionalizante",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "MATi2305": {
+    "codigo": "MATi2305",
+    "codigo_oficial": "MATi2305",
+    "nome": "Álgebra Linear em Nível Intermediário",
+    "periodo": 2,
+    "ordem": 4,
+    "carga_horaria": 64,
+    "categoria": "matematica",
+    "pre_requisitos": [
+      "MATi2302"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ELTi2234": {
+    "codigo": "ELTi2234",
+    "codigo_oficial": "ELTi2234",
+    "nome": "Fundamentos de Circuitos Digitais",
+    "periodo": 2,
+    "ordem": 5,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "Componente presente na matriz, mas sem ficha de ementário identificada para validar pré-requisitos e co-requisitos."
+  },
+  "ECOi2206": {
+    "codigo": "ECOi2206",
+    "codigo_oficial": "ECOi2206",
+    "nome": "Algoritmos e Estruturas de Dados II",
+    "periodo": 3,
+    "ordem": 1,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2204"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2205": {
+    "codigo": "ECOi2205",
+    "codigo_oficial": "ECOi2205",
+    "nome": "Programação Orientada a Objetos",
+    "periodo": 3,
+    "ordem": 2,
+    "carga_horaria": 32,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2204"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "MATi2301": {
+    "codigo": "MATi2301",
+    "codigo_oficial": "MATi2301",
+    "nome": "Cálculo I",
+    "periodo": 3,
+    "ordem": 3,
+    "carga_horaria": 64,
+    "categoria": "matematica",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "BIAi2507": {
+    "codigo": "BIAi2507",
+    "codigo_oficial": "BIAi2507",
+    "nome": "Aprendizado de Máquina I",
+    "periodo": 3,
+    "ordem": 4,
+    "carga_horaria": 64,
+    "categoria": "profissionalizante",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2210": {
+    "codigo": "ECOi2210",
+    "codigo_oficial": "ECOi2210",
+    "nome": "Análise e Desenvolvimento de Software I",
+    "periodo": 3,
+    "ordem": 5,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2204"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "HUMI015": {
+    "codigo": "HUMI015",
+    "codigo_oficial": "HUMI015",
+    "nome": "Ciência, Tecnologia e Sociedade",
+    "periodo": 3,
+    "ordem": 6,
+    "carga_horaria": 32,
+    "categoria": "humanas",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2207": {
+    "codigo": "ECOi2207",
+    "codigo_oficial": "ECOi2207",
+    "nome": "Projeto e Análise de Algoritmos",
+    "periodo": 4,
+    "ordem": 1,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2204"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2213": {
+    "codigo": "ECOi2213",
+    "codigo_oficial": "ECOi2213",
+    "nome": "Análise e Desenvolvimento de Software II",
+    "periodo": 4,
+    "ordem": 2,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2210"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "BIAi2505": {
+    "codigo": "BIAi2505",
+    "codigo_oficial": "BIAi2505",
+    "nome": "Aprendizado de Máquina II",
+    "periodo": 4,
+    "ordem": 3,
+    "carga_horaria": 64,
+    "categoria": "profissionalizante",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "MATi2303": {
+    "codigo": "MATi2303",
+    "codigo_oficial": "MATi2303",
+    "nome": "Cálculo II",
+    "periodo": 4,
+    "ordem": 4,
+    "carga_horaria": 64,
+    "categoria": "matematica",
+    "pre_requisitos": [],
+    "co_requisitos": [
+      "MATi2301"
+    ],
+    "carga_horaria_minima": 0
+  },
+  "MATi2304": {
+    "codigo": "MATi2304",
+    "codigo_oficial": "MATi2304",
+    "nome": "Probabilidade e Estatística",
+    "periodo": 4,
+    "ordem": 5,
+    "carga_horaria": 64,
+    "categoria": "matematica",
+    "pre_requisitos": [],
+    "co_requisitos": [
+      "MATi2301"
+    ],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2215": {
+    "codigo": "ECOi2215",
+    "codigo_oficial": "ECOi2215",
+    "nome": "Análise e Desenvolvimento de Software III",
+    "periodo": 5,
+    "ordem": 1,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2210"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2209": {
+    "codigo": "ECOi2209",
+    "codigo_oficial": "ECOi2209",
+    "nome": "Linguagens de Programação",
+    "periodo": 5,
+    "ordem": 2,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2204"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2208": {
+    "codigo": "ECOi2208",
+    "codigo_oficial": "ECOi2208",
+    "nome": "Arquitetura de Computadores",
+    "periodo": 5,
+    "ordem": 3,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ELTI2202"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "O ementário do PPC cita código(s) não presente(s) na matriz: ELTI2202. Necessária validação com a coordenação."
+  },
+  "MATiXX": {
+    "codigo": "MATiXX",
+    "codigo_oficial": "MATiXX",
+    "nome": "Cálculo Numérico para Computação",
+    "periodo": 5,
+    "ordem": 4,
+    "carga_horaria": 64,
+    "categoria": "matematica",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "Código provisório no PPC; confirmar código definitivo."
+  },
+  "ECOi2211": {
+    "codigo": "ECOi2211",
+    "codigo_oficial": "ECOi2211",
+    "nome": "Sistemas Operacionais",
+    "periodo": 5,
+    "ordem": 5,
+    "carga_horaria": 32,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2208"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2212": {
+    "codigo": "ECOi2212",
+    "codigo_oficial": "ECOi2212",
+    "nome": "Laboratório de Sistemas Operacionais",
+    "periodo": 5,
+    "ordem": 6,
+    "carga_horaria": 32,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2208"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2218": {
+    "codigo": "ECOi2218",
+    "codigo_oficial": "ECOi2218",
+    "nome": "Análise e Desenvolvimento de Software IV",
+    "periodo": 6,
+    "ordem": 1,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2213"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "CCOi2503": {
+    "codigo": "CCOi2503",
+    "codigo_oficial": "CCOi2503",
+    "nome": "Aplicações em Grafos",
+    "periodo": 6,
+    "ordem": 2,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2216": {
+    "codigo": "ECOi2216",
+    "codigo_oficial": "ECOi2216",
+    "nome": "Redes de Computadores",
+    "periodo": 6,
+    "ordem": 3,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2204"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "CCOi2507": {
+    "codigo": "CCOi2507",
+    "codigo_oficial": "CCOi2507",
+    "nome": "Pesquisa Operacional e Metaheurística",
+    "periodo": 6,
+    "ordem": 4,
+    "carga_horaria": 64,
+    "categoria": "profissionalizante",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "HUMi02": {
+    "codigo": "HUMi02",
+    "codigo_oficial": "HUMi02",
+    "nome": "Língua Portuguesa",
+    "periodo": 6,
+    "ordem": 5,
+    "carga_horaria": 32,
+    "categoria": "humanas",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "HUMi2204": {
+    "codigo": "HUMi2204",
+    "codigo_oficial": "HUMi2204",
+    "nome": "Cidadania e Responsabilidade Social",
+    "periodo": 6,
+    "ordem": 6,
+    "carga_horaria": 32,
+    "categoria": "humanas",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "CCOi2505": {
+    "codigo": "CCOi2505",
+    "codigo_oficial": "CCOi2505",
+    "nome": "Computação Gráfica e Processamento Digital de Imagens",
+    "periodo": 7,
+    "ordem": 1,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOI04",
+      "MATI02",
+      "ECAI44"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "O ementário do PPC cita código(s) não presente(s) na matriz: ECOI04, MATI02, ECAI44. Necessária validação com a coordenação."
+  },
+  "ECOi2220": {
+    "codigo": "ECOi2220",
+    "codigo_oficial": "ECOi2220",
+    "nome": "Sistemas Paralelos e Distribuídos",
+    "periodo": 7,
+    "ordem": 2,
+    "carga_horaria": 32,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOi2216"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2214": {
+    "codigo": "ECOi2214",
+    "codigo_oficial": "ECOi2214",
+    "nome": "Teoria da Computação",
+    "periodo": 7,
+    "ordem": 3,
+    "carga_horaria": 32,
+    "categoria": "computacao",
+    "pre_requisitos": [
+      "ECOI2203"
+    ],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "O ementário do PPC cita código(s) não presente(s) na matriz: ECOI2203. Necessária validação com a coordenação."
+  },
+  "HUMi2206": {
+    "codigo": "HUMi2206",
+    "codigo_oficial": "HUMi2206",
+    "nome": "Metodologia Científica",
+    "periodo": 7,
+    "ordem": 4,
+    "carga_horaria": 32,
+    "categoria": "humanas",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "EPRIB001": {
+    "codigo": "EPRIB001",
+    "codigo_oficial": "EPRIB001",
+    "nome": "Administração",
+    "periodo": 7,
+    "ordem": 5,
+    "carga_horaria": 32,
+    "categoria": "humanas",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "OPT_I": {
+    "codigo": "OPT_I",
+    "codigo_oficial": "OPT",
+    "nome": "Optativa I",
+    "periodo": 7,
+    "ordem": 6,
+    "carga_horaria": 64,
+    "categoria": "optativa",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "Identificador interno para distinguir as quatro vagas OPT da matriz (código oficial: OPT)."
+  },
+  "OPT_II": {
+    "codigo": "OPT_II",
+    "codigo_oficial": "OPT",
+    "nome": "Optativa II",
+    "periodo": 7,
+    "ordem": 7,
+    "carga_horaria": 64,
+    "categoria": "optativa",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "Identificador interno para distinguir as quatro vagas OPT da matriz (código oficial: OPT)."
+  },
+  "TCC_I": {
+    "codigo": "TCC_I",
+    "codigo_oficial": "TCC",
+    "nome": "Trabalho de Conclusão de Curso I",
+    "periodo": 7,
+    "ordem": 8,
+    "carga_horaria": 144,
+    "categoria": "tcc",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "A matriz não especifica pré-requisitos ou co-requisitos para este componente de TCC."
+  },
+  "ELTi22XX": {
+    "codigo": "ELTi22XX",
+    "codigo_oficial": "ELTi22XX",
+    "nome": "Sistemas Embarcados para Computação",
+    "periodo": 8,
+    "ordem": 1,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "Código provisório no PPC; confirmar código definitivo."
+  },
+  "CCOi2508": {
+    "codigo": "CCOi2508",
+    "codigo_oficial": "CCOi2508",
+    "nome": "Auditoria e Segurança de Sistemas de Informação",
+    "periodo": 8,
+    "ordem": 2,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "ECOi2219": {
+    "codigo": "ECOi2219",
+    "codigo_oficial": "ECOi2219",
+    "nome": "Compiladores",
+    "periodo": 8,
+    "ordem": 3,
+    "carga_horaria": 64,
+    "categoria": "computacao",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0
+  },
+  "OPT_III": {
+    "codigo": "OPT_III",
+    "codigo_oficial": "OPT",
+    "nome": "Optativa III",
+    "periodo": 8,
+    "ordem": 4,
+    "carga_horaria": 64,
+    "categoria": "optativa",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "Identificador interno para distinguir as quatro vagas OPT da matriz (código oficial: OPT)."
+  },
+  "OPT_IV": {
+    "codigo": "OPT_IV",
+    "codigo_oficial": "OPT",
+    "nome": "Optativa IV",
+    "periodo": 8,
+    "ordem": 5,
+    "carga_horaria": 64,
+    "categoria": "optativa",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "Identificador interno para distinguir as quatro vagas OPT da matriz (código oficial: OPT)."
+  },
+  "TCC_II": {
+    "codigo": "TCC_II",
+    "codigo_oficial": "TCC",
+    "nome": "Trabalho de Conclusão de Curso II",
+    "periodo": 8,
+    "ordem": 6,
+    "carga_horaria": 216,
+    "categoria": "tcc",
+    "pre_requisitos": [],
+    "co_requisitos": [],
+    "carga_horaria_minima": 0,
+    "observacao": "A matriz não especifica pré-requisitos ou co-requisitos para este componente de TCC."
+  }
+}

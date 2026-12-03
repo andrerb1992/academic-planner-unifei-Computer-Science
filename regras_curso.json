@@ -1,0 +1,15 @@
+{
+  "versao_ppc": "CCO 2026 (ICT/Itabira) v2.1",
+  "unidade": "h/a",
+  "minutos_hora_aula": 50,
+  "carga_horaria_total": 3840,
+  "frequencia_minima_percentual": 75,
+  "extensao_minimo_no_curso_percentual": 50,
+  "requisitos_integralizacao": {
+    "obrigatorias": 2304,
+    "optativas": 256,
+    "tcc": 360,
+    "atividades_complementares": 536,
+    "extensao": 384
+  }
+}

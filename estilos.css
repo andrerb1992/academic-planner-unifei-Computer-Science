@@ -1,0 +1,227 @@
+
+.main-title {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555555;
+    margin-top: 0;
+    margin-bottom: 28px;
+}
+
+
+
+.legenda {
+    margin-top: 10px;
+    margin-bottom: 28px;
+}
+
+.legenda-item {
+    display: inline-block;
+    margin-right: 24px;
+    margin-bottom: 8px;
+}
+
+.legenda-cor {
+    display: inline-block;
+
+    width: 17px;
+    height: 17px;
+
+    margin-right: 6px;
+
+    border: 1px solid #222222;
+    border-radius: 4px;
+
+    vertical-align: middle;
+}
+
+
+
+div[class*="st-key-cartao_"] button {
+    width: 100%;
+    height: 185px;
+    min-height: 185px;
+    max-height: 185px;
+
+    padding: 14px 10px;
+
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 14px;
+
+    white-space: pre-wrap;
+
+    line-height: 1.35;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        opacity 0.15s ease,
+        background-color 0.15s ease;
+}
+
+div[class*="st-key-cartao_"] button p {
+    white-space: pre-wrap;
+    margin: 0;
+}
+
+div[class*="st-key-cartao_"] button:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 7px 15px
+        rgba(0, 0, 0, 0.18);
+}
+
+div[class*="st-key-cartao_"] button:focus {
+    outline: none;
+}
+
+div[class*="st-key-cartao_"] button:active {
+    transform: scale(0.98);
+}
+
+
+
+div[class*="st-key-cartao_liberada_"] button {
+    background-color: #657b5d;
+    color: #ffffff;
+}
+
+
+
+div[class*="st-key-cartao_aprovada_"] button {
+    background-color: #d8f3c8;
+    color: #14220f;
+
+    border-width: 3px;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(114, 201, 75, 0.55);
+}
+
+
+
+div[class*="st-key-cartao_bloqueada_"] button {
+    background-color: #555555;
+    color: #eeeeee;
+
+    opacity: 0.55;
+}
+
+div[class*="st-key-cartao_bloqueada_"] button:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+
+
+div[class*="_computacao_"] button {
+    border-color: #579b2f;
+}
+
+div[class*="_matematica_"] button {
+    border-color: #d7c900;
+}
+
+div[class*="_profissionalizante_"] button {
+    border-color: #0097c7;
+}
+
+div[class*="_aplicacoes_"] button {
+    border-color: #dd9c6d;
+}
+
+div[class*="_humanas_"] button {
+    border-color: #8d8d8d;
+}
+
+div[class*="_optativa_"] button {
+    border-color: #917aa8;
+}
+
+div[class*="_tcc_"] button {
+    border-color: #70aeba;
+}
+
+
+
+div[class*="st-key-cartao_liberada_computacao_"] button {
+    background-color: #52783c;
+}
+
+div[class*="st-key-cartao_liberada_matematica_"] button {
+    background-color: #948d20;
+}
+
+div[class*="st-key-cartao_liberada_profissionalizante_"] button {
+    background-color: #287d98;
+}
+
+div[class*="st-key-cartao_liberada_aplicacoes_"] button {
+    background-color: #a87351;
+}
+
+div[class*="st-key-cartao_liberada_humanas_"] button {
+    background-color: #777777;
+}
+
+div[class*="st-key-cartao_liberada_optativa_"] button {
+    background-color: #705f82;
+}
+
+div[class*="st-key-cartao_liberada_tcc_"] button {
+    background-color: #557f88;
+}
+
+
+
+div[class*="st-key-cartao_aprovada_computacao_"] button {
+    background-color: #d8f3c8;
+}
+
+div[class*="st-key-cartao_aprovada_matematica_"] button {
+    background-color: #fff7ad;
+}
+
+div[class*="st-key-cartao_aprovada_profissionalizante_"] button {
+    background-color: #c8effa;
+}
+
+div[class*="st-key-cartao_aprovada_aplicacoes_"] button {
+    background-color: #f7d7c0;
+}
+
+div[class*="st-key-cartao_aprovada_humanas_"] button {
+    background-color: #eeeeee;
+}
+
+div[class*="st-key-cartao_aprovada_optativa_"] button {
+    background-color: #ddd3e8;
+}
+
+div[class*="st-key-cartao_aprovada_tcc_"] button {
+    background-color: #d5edf2;
+}
+
+
+
+@media screen and (max-width: 1000px) {
+    div[class*="st-key-cartao_"] button {
+        height: 160px;
+        min-height: 160px;
+        max-height: 160px;
+        padding: 10px 7px;
+        font-size: 13px;
+    }
+}
